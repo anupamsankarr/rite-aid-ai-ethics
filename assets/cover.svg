@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+  <title id="title">When a Face Match Becomes an Accusation</title>
+  <desc id="desc">An abstract image frame and overlapping circles beside a title about facial recognition and ethics.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102438"/><stop offset="1" stop-color="#105b60"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#a2e6df" stroke-opacity=".12"/></pattern>
+  </defs>
+  <rect width="1000" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1000" height="260" rx="16" fill="url(#grid)"/>
+  <g fill="none" stroke="#6ee7d2" stroke-width="2" opacity=".85">
+    <rect x="740" y="37" width="202" height="186" rx="15" stroke-dasharray="6 7"/>
+    <circle cx="822" cy="112" r="35"/>
+    <path d="M770 199c2-38 26-53 52-53s50 15 52 53"/>
+    <circle cx="862" cy="112" r="35" stroke="#f6c779"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="44" y="55" font-size="15" letter-spacing="3" fill="#89e6d5">CASE STUDY  /  AI ETHICS</text>
+    <text x="42" y="113" font-size="38" font-weight="700" fill="#fff">When a Face Match</text>
+    <text x="42" y="158" font-size="38" font-weight="700" fill="#fff">Becomes an Accusation</text>
+    <text x="44" y="211" font-size="19" fill="#c8e7e5">Rite Aid · Consumer impact · Accountability</text>
+  </g>
+</svg>
